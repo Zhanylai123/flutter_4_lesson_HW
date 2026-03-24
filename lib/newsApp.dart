@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_news_app/newsHome.dart';
 
@@ -10,12 +9,19 @@ class NewsApp extends StatelessWidget {
       title: 'Новостной экран',
       theme: ThemeData(
         useMaterial3: true,
-        colorSchemeSeed: Colors.tealAccent,
-        scaffoldBackgroundColor: const Color.fromARGB(255, 194, 242, 253),
+        colorSchemeSeed: const Color.fromARGB(255, 128, 25, 146),
+        scaffoldBackgroundColor: const Color.fromARGB(255, 195, 215, 215),
         textTheme: TextTheme(
-          titleLarge: TextStyle(fontSize: 18, fontWeight: FontWeight.bold ),
-          bodyMedium: TextStyle(fontSize: 13),
-
+          titleLarge: TextStyle(
+            fontSize: 18,
+            fontWeight: FontWeight.bold,
+            fontFamily: 'Oswald-VariableFont_wght',
+          ),
+          bodyMedium: TextStyle(
+            fontSize: 13,
+            //fontStyle: FontStyle.italic,
+            fontFamily: 'Oswald-VariableFont_wght',
+          ),
         ),
       ),
       home: NewsHome(),
