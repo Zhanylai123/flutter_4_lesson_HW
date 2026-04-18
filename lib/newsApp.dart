@@ -10,7 +10,7 @@ class NewsApp extends StatelessWidget {
       theme: ThemeData(
         useMaterial3: true,
         colorSchemeSeed: const Color.fromARGB(255, 128, 25, 146),
-        scaffoldBackgroundColor: const Color.fromARGB(255, 195, 215, 215),
+        scaffoldBackgroundColor: const Color.fromARGB(255, 238, 239, 239),
         textTheme: TextTheme(
           titleLarge: TextStyle(
             fontSize: 18,
